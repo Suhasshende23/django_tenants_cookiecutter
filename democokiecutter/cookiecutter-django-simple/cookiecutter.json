@@ -1,0 +1,7 @@
+{
+  "project_name": "My Django Project",
+  "project_slug": "my_django_project",
+  "author_name": "Suhas Shende",
+  "email": "suhas@example.com",
+  "description": "A simple Django project template"
+}
